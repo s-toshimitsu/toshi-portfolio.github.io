@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.7;
+  color: #2c2a29;
+  background-color: #f7f5f0;
+}
+
+.container {
+  width: 920px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px;
+}
+
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #e5e0d8;
+  padding: 40px 0 32px 0;
+  margin-bottom: 30px;
+}
+
+header .midashi {
+  margin: 10px 0;
+  font-size: 30px;
+}
+
+header .setsumei {
+  margin: 0;
+  color: #5c5855;
+  font-size: 15px;
+}
+
+.sakuhin {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 16px #666;
+}
+
+.gazou img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* border-radius: 8px; */
+  border: 1px solid #ece8e1;
+  background-color: #fafafa;
+  margin: 10px;
+}
+
+.shurui {
+  display: inline-block;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: #e8efe9;
+  color: #3b5540;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.naiyou .midashi {
+  margin: 5px 0;
+  font-size: 23px;
+}
+
+.jyouhou {
+  margin: 12px 0;
+  font-size: 13px;
+  color: #75706b;
+}
+
+h3 {
+  margin: 20px 0 0 0;
+}
+
+.naiyou .setsumei {
+  margin: 5px 0 15px 0;
+  font-size: 14px;
+  color: #3f3c3a;
+}
+
+.button {
+  display: inline-block;
+  padding: 9px 16px;
+  margin-right: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  background-color: #4b6b52;
+  color: #fff;
+}
+
+.button.sub {
+  background-color: #efece6;
+  color: #2c2a29;
+}
+
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 13px;
+  color: #75706b;
+}
+
+.sakuhin:not(:first-child) .gazou img {
+  cursor: zoom-in;
+}
+
+#gazou-modal {
+  border: none;
+  border-radius: 10px;
+  padding: 16px;
+  background-color: #fff;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+
+#gazou-modal::backdrop {
+  background-color: #666;
+}
+
+#kakudai-img {
+  display: block;
+  max-width: 80vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+}
+
+#tojiru-btn {
+  display: block;
+  margin-left: auto;
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 1;
+  padding: 4px 10px;
+  cursor: pointer;
+}
